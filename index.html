@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>inde:go</title>
+
+  <!-- Fonts matching Figma: NEXON Lv1 Gothic Low OTF & godoRounded L -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@kfonts/nexon-lv1-gothic-low-otf/index.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-page" id="sitePage" data-view="home" data-node-id="122:4">
+    <!-- Paper texture background from Figma -->
+    <img
+      src="assets/home-bg.png"
+      alt=""
+      aria-hidden="true"
+      class="page-bg"
+      id="pageBg"
+    >
+
+    <div class="site-canvas">
+      <!-- Top / Floating Category Header (shared across Home & Archive) -->
+      <header class="top-section" id="top" data-node-id="125:304">
+        <div class="header-anchor">
+          <!-- Closed Header Bar (157:2) & Expanded Header2 (122:63) -->
+          <div class="category-shell" id="categoryShell" data-open="false" data-node-id="122:63">
+            <div class="header-bar" data-node-id="157:2">
+              <button
+                type="button"
+                class="header-icon-btn category-toggle-btn"
+                id="categoryToggleBtn"
+                aria-expanded="false"
+                aria-controls="categoryDropdown"
+                aria-label="카테고리 메뉴 열기"
+                data-node-id="125:351"
+              >
+                <img src="assets/icon-category.svg" alt="" width="36" height="36">
+              </button>
+
+              <span class="header-divider" aria-hidden="true" data-node-id="125:354">
+                <img src="assets/line-vertical.svg" alt="" width="34.5" height="1">
+              </span>
+
+              <a
+                href="#home"
+                class="header-title"
+                id="headerTitleLink"
+                aria-label="inde:go 홈으로"
+                data-node-id="125:355"
+              >
+                <span class="header-title-text" data-node-id="125:356">inde:go archive</span>
+              </a>
+
+              <span class="header-divider" aria-hidden="true" data-node-id="125:357">
+                <img src="assets/line-vertical.svg" alt="" width="34.5" height="1">
+              </span>
+
+              <a
+                href="#home"
+                class="header-logo-link"
+                id="headerLogoLink"
+                aria-label="inde:go 홈으로"
+                data-node-id="125:358"
+              >
+                <img src="assets/logo-mark.svg" alt="inde:go" width="16.43" height="27.35" data-node-id="125:359">
+              </a>
+            </div>
+
+            <!-- Expanded Category Dropdown Panel (Header2: 122:63) -->
+            <nav
+              class="category-dropdown"
+              id="categoryDropdown"
+              aria-label="연도별 카테고리"
+              hidden
+            >
+              <div class="category-headline" data-node-id="125:390">
+                <div class="category-headline-inner" data-node-id="125:391">
+                  <div class="category-years">
+                    <button
+                      type="button"
+                      class="category-year-btn is-active"
+                      data-year="2026"
+                      aria-pressed="true"
+                      data-node-id="122:66"
+                    ><span class="category-year-label">2026</span></button>
+                    <span
+                      class="category-year-btn category-year-btn--disabled"
+                      data-year="2027"
+                      aria-disabled="true"
+                      data-node-id="157:68"
+                    ><span class="category-year-label">2027</span></span>
+                  </div>
+                  <button
+                    type="button"
+                    class="header-close-btn category-close-btn"
+                    id="categoryCloseBtn"
+                    aria-label="카테고리 메뉴 닫기"
+                    data-node-id="122:81"
+                  >
+                    <img src="assets/icon-close.svg" alt="" width="32" height="32">
+                  </button>
+                </div>
+                <div class="category-rule category-rule--thick" aria-hidden="true" data-node-id="122:65">
+                  <img src="assets/line-thick.svg" alt="" width="413" height="2">
+                </div>
+              </div>
+
+              <div class="category-content" data-node-id="125:392">
+                <div class="category-row" data-node-id="125:393">
+                  <span class="category-semester" data-node-id="122:71">1학기</span>
+                  <a
+                    href="#archive/2026-1-1"
+                    class="category-link"
+                    data-route="2026_1_1"
+                    data-semester="1학기"
+                    data-category="정규 활동"
+                    data-node-id="122:75"
+                  ><span class="category-link-label">정규 활동</span></a>
+                  <a
+                    href="#archive/2026-1-2"
+                    class="category-link category-link--last"
+                    data-route="2026_1_2"
+                    data-semester="1학기"
+                    data-category="단기 활동"
+                    data-node-id="122:80"
+                  ><span class="category-link-label">단기 활동</span></a>
+                </div>
+
+                <div class="category-rule category-rule--dashed" aria-hidden="true" data-node-id="122:67">
+                  <img src="assets/line-dashed.svg" alt="" width="413" height="1">
+                </div>
+
+                <div class="category-row" data-node-id="125:394">
+                  <span class="category-semester" data-node-id="122:72">여름방학</span>
+                  <a
+                    href="#archive/2026-s-1"
+                    class="category-link"
+                    data-route="2026_S_1"
+                    data-semester="여름방학"
+                    data-category="도둑질 워크숍"
+                    data-node-id="122:76"
+                  ><span class="category-link-label">도둑질 워크숍</span></a>
+                </div>
+
+                <div class="category-rule category-rule--dashed" aria-hidden="true" data-node-id="122:68">
+                  <img src="assets/line-dashed.svg" alt="" width="413" height="1">
+                </div>
+
+                <div class="category-row" data-node-id="126:417">
+                  <span class="category-semester" data-node-id="126:418">2학기</span>
+                  <a
+                    href="#archive/2026-2-1"
+                    class="category-link"
+                    data-route="2026_2_1"
+                    data-semester="2학기"
+                    data-category="디자인 스터디"
+                    data-node-id="126:419"
+                  ><span class="category-link-label">디자인 스터디</span></a>
+                  <a
+                    href="#archive/2026-2-2"
+                    class="category-link category-link--last"
+                    data-route="2026_2_2"
+                    data-semester="2학기"
+                    data-category="필드 스터디"
+                    data-node-id="126:420"
+                  ><span class="category-link-label">필드 스터디</span></a>
+                </div>
+
+                <div class="category-rule category-rule--dashed" aria-hidden="true" data-node-id="122:69">
+                  <img src="assets/line-dashed.svg" alt="" width="413" height="1">
+                </div>
+
+                <div class="category-row" data-node-id="125:398">
+                  <span class="category-semester" data-node-id="125:399">겨울방학</span>
+                  <a
+                    href="#winter-upcoming"
+                    class="category-link"
+                    data-route=""
+                    data-semester="겨울방학"
+                    data-category="추가 예정"
+                    data-node-id="125:400"
+                  ><span class="category-link-label">추가 예정</span></a>
+                </div>
+
+                <div class="category-rule category-rule--dashed" aria-hidden="true" data-node-id="122:70">
+                  <img src="assets/line-dashed.svg" alt="" width="413" height="1">
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      <!-- ==================== HOME VIEW (122:4) ==================== -->
+      <div class="page-view" id="homeView" data-node-id="122:4">
+        <main>
+          <!-- Main Logotype Hero (125:306) + Stop-Motion Objects (125:326) -->
+          <section class="main-section" aria-label="inde:go 로고" data-node-id="125:306">
+            <div class="logotype-wrap" data-node-id="122:6">
+              <img
+                src="assets/logotype.svg"
+                alt="inde:go"
+                width="628"
+                height="255"
+                class="logotype-img"
+              >
+            </div>
+
+            <!-- 9 Blue Industrial Design Objects (image_HomeAnimation: 125:326) -->
+            <div
+              class="home-anim-stage"
+              id="homeAnimStage"
+              aria-hidden="true"
+              data-node-id="125:326"
+            >
+              <div class="home-anim-item home-anim-item--9" data-node-id="122:17">
+                <div class="home-anim-pose home-anim-pose--flip-rot90">
+                  <img src="assets/home-anim-9.png" alt="" width="411" height="411">
+                </div>
+              </div>
+              <div class="home-anim-item home-anim-item--8" data-node-id="122:16">
+                <div class="home-anim-pose home-anim-pose--rot90">
+                  <img src="assets/home-anim-8.png" alt="" width="410" height="410">
+                </div>
+              </div>
+              <div class="home-anim-item home-anim-item--7" data-node-id="122:21">
+                <div class="home-anim-pose home-anim-pose--flip-rot180">
+                  <img src="assets/home-anim-7.png" alt="" width="411" height="411">
+                </div>
+              </div>
+              <div class="home-anim-item home-anim-item--6" data-node-id="122:19">
+                <div class="home-anim-pose">
+                  <img src="assets/home-anim-6.png" alt="" width="411" height="411">
+                </div>
+              </div>
+              <div class="home-anim-item home-anim-item--5" data-node-id="122:15">
+                <div class="home-anim-pose">
+                  <img src="assets/home-anim-5.png" alt="" width="411" height="411">
+                </div>
+              </div>
+              <div class="home-anim-item home-anim-item--4" data-node-id="122:20">
+                <div class="home-anim-pose">
+                  <img src="assets/home-anim-4.png" alt="" width="411" height="411">
+                </div>
+              </div>
+              <div class="home-anim-item home-anim-item--3" data-node-id="122:23">
+                <div class="home-anim-pose">
+                  <img src="assets/home-anim-3.png" alt="" width="411" height="411">
+                </div>
+              </div>
+              <div class="home-anim-item home-anim-item--2" data-node-id="122:18">
+                <div class="home-anim-pose">
+                  <img src="assets/home-anim-2.png" alt="" width="410" height="410">
+                </div>
+              </div>
+              <div class="home-anim-item home-anim-item--1" data-node-id="122:22">
+                <div class="home-anim-pose">
+                  <img src="assets/home-anim-1.png" alt="" width="411" height="411">
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Introduction Section (181:172) -->
+          <section class="introduction-section home-introduction-section" aria-labelledby="intro-heading" data-node-id="181:172">
+            <div class="introduction-content" data-node-id="181:173">
+              <h1 id="intro-heading" class="introduction-heading" data-node-id="181:174">소개</h1>
+              <div class="introduction-body" data-node-id="181:175">
+                <p>홍익대학교 산업디자인 전공 디자인 스터디 소모임 inde:go(인디고)의 아카이브 웹사이트입니다.</p>
+                <p class="introduction-body-spacer" aria-hidden="true">&nbsp;</p>
+                <p>2019년 스터디 소모임으로 시작해 2026년부터 디자인 중점 스터디로 새롭게 거듭난 inde:go는 ‘independence(인디)’와 ‘go’의 합성어입니다. 기존 방식에 얽매이지 않는 독립적인 창작 정신처럼, 전공 수업의 틀 안에서는 시도하기 어려웠던 자유로운 디자인 탐구를 이어갑니다. 부원들과 평소 궁금했던 주제를 실험하고 나누며 쌓아온 모든 과정을 이곳에 아카이브합니다.</p>
+              </div>
+            </div>
+
+            <!-- Home Introduction Graphic (181:176: 1440x639) -->
+            <div class="home-intro-media" data-node-id="181:176">
+              <img
+                src="assets/home-intro-image.png"
+                alt="inde:go 산업디자인 스터디 아카이브 그래픽"
+                width="1440"
+                height="639"
+                class="home-intro-image"
+              >
+            </div>
+          </section>
+        </main>
+
+        <!-- Info_Credit1 / Footer Section (174:54) -->
+        <footer class="credit-section" data-node-id="174:54">
+          <div class="credit-social" data-node-id="174:51">
+            <p class="credit-line">
+              <strong class="credit-label">Instagram</strong>
+              <a
+                href="https://www.instagram.com/indego_official/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="credit-link"
+              >@indego_official</a>
+            </p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line" data-node-id="174:52">© 2026 inde:go. All rights reserved.</p>
+          <div class="credit-author" data-node-id="174:53">
+            <p class="credit-line">Designed &amp; Developed by HYOLIN KIM</p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line" data-node-id="233:2176">Fonts: NEXON Lv1 Gothic (© NEXON Korea), godoRounded (© NHN Commerce)</p>
+        </footer>
+      </div>
+
+      <!-- ==================== 2026_1_1 VIEW: 1학기 정규 활동 (165:576) ==================== -->
+      <div class="page-view" id="archive202611View" data-node-id="165:576" hidden>
+        <main>
+          <!-- Category Breadcrumb Section (174:96) -->
+          <section class="archive-category-section" aria-label="현재 카테고리" data-node-id="174:96">
+            <div class="archive-category-inner" data-node-id="I174:96;174:89">
+              <p class="archive-category-year" data-node-id="I174:96;174:90">2026</p>
+              <div class="archive-category-rule" aria-hidden="true" data-node-id="I174:96;174:91">
+                <img src="assets/archive-line-thick.svg" alt="" width="940" height="2">
+              </div>
+              <div class="archive-category-meta" data-node-id="I174:96;174:92">
+                <span class="archive-category-semester" data-node-id="I174:96;174:93">1학기</span>
+                <span class="archive-category-name" data-node-id="I174:96;174:94">정규 활동</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Introduction Section + 1-Up Infinite Carousel (184:313) -->
+          <section class="introduction-section workshop-introduction-section" aria-labelledby="archive11IntroHeading" data-node-id="184:313">
+            <div class="introduction-content" data-node-id="184:314">
+              <h1 id="archive11IntroHeading" class="introduction-heading" data-node-id="184:315">디자인 탐구</h1>
+              <p class="introduction-body" data-node-id="184:316">
+                9주동안 각자 자유 주제로 디자인과 관련된 탐구를 진행하고 격주로 만나 그 과정을 서로 공유하며 피드백하는 활동입니다. 부원들은 공유 플랫폼에 자신의 탐구 활동을 기록하였으며, 정규 활동이 끝난 후 인디고의 인스타그램 매거진인 ‘월간인디고’의 형식으로 활동 내용을 정리했습니다.
+              </p>
+            </div>
+
+            <!-- Scroll Carousel (233:2163) with Previous button2 (233:2170) & Next Button2 (233:2172) -->
+            <div class="study-carousel" id="studyCarousel" aria-roledescription="carousel" aria-label="디자인 탐구 활동 이미지">
+              <button
+                type="button"
+                class="workshop-chevron-btn workshop-chevron-btn--prev"
+                id="studyPrevBtn"
+                aria-label="이전 이미지"
+                data-node-id="233:2170"
+              >
+                <img src="assets/icon-chevron-prev.svg" alt="" width="51" height="53">
+              </button>
+
+              <div class="study-carousel-viewport" data-node-id="233:2163">
+                <div class="study-carousel-track" id="studyCarouselTrack">
+                  <!-- Leading clone of slide 4 for seamless backward wrap -->
+                  <div class="study-carousel-slide" aria-hidden="true">
+                    <img src="assets/study-slide-4.png" alt="" width="940" height="535">
+                  </div>
+                  <!-- Real slides 1..4 -->
+                  <div class="study-carousel-slide" data-slide-index="0" data-node-id="233:1668">
+                    <img src="assets/study-slide-1.png" alt="디자인 탐구 활동 현장" width="940" height="627">
+                  </div>
+                  <div class="study-carousel-slide" data-slide-index="1" data-node-id="233:2155">
+                    <img src="assets/study-slide-2.png" alt="디자인 탐구 기록 보드 1" width="940" height="539">
+                  </div>
+                  <div class="study-carousel-slide" data-slide-index="2" data-node-id="233:2158">
+                    <img src="assets/study-slide-3.png" alt="디자인 탐구 기록 보드 2" width="940" height="543">
+                  </div>
+                  <div class="study-carousel-slide" data-slide-index="3" data-node-id="233:2161">
+                    <img src="assets/study-slide-4.png" alt="디자인 탐구 기록 보드 3" width="940" height="535">
+                  </div>
+                  <!-- Trailing clone of slide 1 for seamless forward wrap -->
+                  <div class="study-carousel-slide" aria-hidden="true">
+                    <img src="assets/study-slide-1.png" alt="" width="940" height="627">
+                  </div>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="workshop-chevron-btn workshop-chevron-btn--next"
+                id="studyNextBtn"
+                aria-label="다음 이미지"
+                data-node-id="233:2172"
+              >
+                <img src="assets/icon-chevron-next.svg" alt="" width="51" height="53">
+              </button>
+            </div>
+          </section>
+
+          <!-- Category select1 Cards (165:591) -->
+          <section class="archive-select-section" aria-label="항목 선택" data-node-id="165:591">
+            <!-- Card 1: 김가람 (HoverAni(1): 232:1286) -->
+            <a
+              href="https://www.instagram.com/p/DahGSOsmEUr/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="studyCard1"
+              data-node-id="165:592"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="232:1286">
+                <span class="archive-card-photo-slot archive-card-photo-slot--st1-1" data-node-id="232:1303">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--st1-1">
+                    <img
+                      src="assets/hover-2026-1-1-1-photo1.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+                <span class="archive-card-photo-slot archive-card-photo-slot--st1-2" data-node-id="232:1305">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--st1-2">
+                    <img
+                      src="assets/hover-2026-1-1-1-photo2.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--st1-2"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="165:593">
+                <span class="archive-card-title" data-node-id="165:594">김가람</span>
+                <span class="archive-card-desc" data-node-id="165:595">실과 기타 물질의 결합에 따른 다양한 활용 방향성 연구</span>
+              </span>
+            </a>
+
+            <!-- Card 2: 김민성 (HoverAni(2): 232:1307) -->
+            <a
+              href="https://www.instagram.com/p/DahGiLtGOfv/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="studyCard2"
+              data-node-id="165:596"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="232:1307">
+                <span class="archive-card-photo-slot archive-card-photo-slot--st2-1" data-node-id="232:1319">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--st2-1">
+                    <img
+                      src="assets/hover-2026-1-1-2-photo1.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--st2-1"
+                    >
+                  </span>
+                </span>
+                <span class="archive-card-photo-slot archive-card-photo-slot--st2-2" data-node-id="232:1322">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--st2-2">
+                    <img
+                      src="assets/hover-2026-1-1-2-photo2.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--st2-2"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="165:597">
+                <span class="archive-card-title" data-node-id="165:598">김민성</span>
+                <span class="archive-card-desc" data-node-id="165:599">자동차의 도어핸들과 UX</span>
+              </span>
+            </a>
+
+            <!-- Card 3: 이지원 (HoverAni(3): 232:1324, ExplainPage(1-1..3): 233:1481..1513) -->
+            <button
+              type="button"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="studyCard3"
+              data-explain-deck="study-1"
+              data-node-id="165:600"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="232:1324">
+                <span class="archive-card-photo-slot archive-card-photo-slot--st3-1" data-node-id="233:1529">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--st3-1">
+                    <img
+                      src="assets/hover-2026-1-1-3-photo1.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+                <span class="archive-card-photo-slot archive-card-photo-slot--st3-2" data-node-id="233:1530">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--st3-2">
+                    <img
+                      src="assets/hover-2026-1-1-3-photo2.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="165:601">
+                <span class="archive-card-title" data-node-id="165:602">이지원</span>
+                <span class="archive-card-desc" data-node-id="165:603">한지 탐구</span>
+              </span>
+            </button>
+          </section>
+        </main>
+
+        <!-- Info_Credit1 / Footer Section (174:54) -->
+        <footer class="credit-section" data-node-id="174:54">
+          <div class="credit-social" data-node-id="174:51">
+            <p class="credit-line">
+              <strong class="credit-label">Instagram</strong>
+              <a
+                href="https://www.instagram.com/indego_official/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="credit-link"
+              >@indego_official</a>
+            </p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line" data-node-id="174:52">© 2026 inde:go. All rights reserved.</p>
+          <div class="credit-author" data-node-id="174:53">
+            <p class="credit-line">Designed &amp; Developed by HYOLIN KIM</p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line" data-node-id="233:2176">Fonts: NEXON Lv1 Gothic (© NEXON Korea), godoRounded (© NHN Commerce)</p>
+        </footer>
+      </div>
+
+      <!-- ==================== 2026_1_2 VIEW: 1학기 단기 활동 (122:102) ==================== -->
+      <div class="page-view" id="archive202612View" data-node-id="122:102" hidden>
+        <main>
+          <!-- Category Breadcrumb Section (165:575) -->
+          <section class="archive-category-section" aria-label="현재 카테고리" data-node-id="165:575">
+            <div class="archive-category-inner" data-node-id="165:569">
+              <p class="archive-category-year" data-node-id="165:566">2026</p>
+              <div class="archive-category-rule" aria-hidden="true" data-node-id="165:567">
+                <img src="assets/archive-line-thick.svg" alt="" width="940" height="2">
+              </div>
+              <div class="archive-category-meta" data-node-id="165:570">
+                <span class="archive-category-semester" data-node-id="165:571">1학기</span>
+                <span class="archive-category-name" data-node-id="165:572">단기 활동</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Introduction Section (184:308) -->
+          <section class="introduction-section archive-introduction-section" aria-labelledby="archive12IntroHeading" data-node-id="184:308">
+            <div class="introduction-content" data-node-id="184:309">
+              <h1 id="archive12IntroHeading" class="introduction-heading" data-node-id="184:310">단기 활동</h1>
+              <p class="introduction-body" data-node-id="184:311">
+                정규 활동인 ‘디자인 탐구’ 외에 진행되는 일회성 활동입니다. 부원들과 함께 답사나 전시 관람을 하거나 ‘만원의 행복’, ‘인디고 영화제’ 등의 활동을 통해 새로운 방식으로 디자인을 탐구하며 시각을 넓힐 수 있도록 했습니다.
+              </p>
+            </div>
+          </section>
+
+          <!-- Category select1 Cards (130:43) -->
+          <section class="archive-select-section" aria-label="항목 선택" data-node-id="130:43">
+            <!-- Card 1: 답사 (HoverAni(1): 165:644) -->
+            <a
+              href="https://www.instagram.com/p/DWf_MeLGK3X/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="shortCard1"
+              data-node-id="130:42"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="165:644">
+                <span class="archive-card-photo-slot archive-card-photo-slot--c1-1" data-node-id="166:662">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--c1-1">
+                    <img
+                      src="assets/hover-2026-1-2-1-photo1.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--c1-1"
+                    >
+                  </span>
+                </span>
+                <span class="archive-card-photo-slot archive-card-photo-slot--c1-2" data-node-id="165:638">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--c1-2">
+                    <img
+                      src="assets/hover-2026-1-2-1-photo2.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--c1-2"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="130:38">
+                <span class="archive-card-title" data-node-id="130:39">답사</span>
+                <span class="archive-card-desc" data-node-id="130:40">현대카드 디자인 라이브러리</span>
+              </span>
+            </a>
+
+            <!-- Card 2: 만원의 행복 (HoverAni(2): 184:225) -->
+            <a
+              href="https://www.instagram.com/p/DXD1rKMGKf-/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="shortCard2"
+              data-node-id="165:498"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="184:225">
+                <span class="archive-card-photo-slot archive-card-photo-slot--c2-1" data-node-id="184:263">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--c2-1">
+                    <img
+                      src="assets/hover-2026-1-2-2-photo1.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+                <span class="archive-card-photo-slot archive-card-photo-slot--c2-2" data-node-id="184:264">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--c2-2">
+                    <img
+                      src="assets/hover-2026-1-2-2-photo2.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="165:499">
+                <span class="archive-card-title" data-node-id="165:500">만원의 행복</span>
+                <span class="archive-card-desc" data-node-id="165:501">구조와 물성을 탐구하는 활동</span>
+              </span>
+            </a>
+
+            <!-- Card 3: 전시 관람 (HoverAni(3): 184:272) -->
+            <a
+              href="https://www.instagram.com/p/DYRiACXGHBq/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="shortCard3"
+              data-node-id="165:503"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="184:272">
+                <span class="archive-card-photo-slot archive-card-photo-slot--c3-1" data-node-id="184:284">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--c3-1">
+                    <img
+                      src="assets/hover-2026-1-2-3-photo1.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+                <span class="archive-card-photo-slot archive-card-photo-slot--c3-2" data-node-id="184:285">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--c3-2">
+                    <img
+                      src="assets/hover-2026-1-2-3-photo2.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="165:504">
+                <span class="archive-card-title" data-node-id="165:505">전시 관람</span>
+                <span class="archive-card-desc" data-node-id="165:506">피크닉(piknic)</span>
+              </span>
+            </a>
+
+            <!-- Card 4: 인디고 영화제 (HoverAni(4): 184:288) -->
+            <a
+              href="https://www.instagram.com/p/DZ1z1SZGDaI/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="shortCard4"
+              data-node-id="165:538"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="184:288">
+                <span class="archive-card-photo-slot archive-card-photo-slot--c4-1" data-node-id="184:318">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--c4-1">
+                    <img
+                      src="assets/hover-2026-1-2-4-photo1.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+                <span class="archive-card-photo-slot archive-card-photo-slot--c4-2" data-node-id="184:295">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--c4-2">
+                    <img
+                      src="assets/hover-2026-1-2-4-photo2.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="165:539">
+                <span class="archive-card-title" data-node-id="165:540">인디고 영화제</span>
+                <span class="archive-card-desc" data-node-id="165:541">콘클라베</span>
+              </span>
+            </a>
+          </section>
+        </main>
+
+        <!-- Info_Credit1 / Footer Section (174:54) -->
+        <footer class="credit-section" data-node-id="174:54">
+          <div class="credit-social" data-node-id="174:51">
+            <p class="credit-line">
+              <strong class="credit-label">Instagram</strong>
+              <a
+                href="https://www.instagram.com/indego_official/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="credit-link"
+              >@indego_official</a>
+            </p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line" data-node-id="174:52">© 2026 inde:go. All rights reserved.</p>
+          <div class="credit-author" data-node-id="174:53">
+            <p class="credit-line">Designed &amp; Developed by HYOLIN KIM</p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line" data-node-id="233:2176">Fonts: NEXON Lv1 Gothic (© NEXON Korea), godoRounded (© NHN Commerce)</p>
+        </footer>
+      </div>
+
+      <!-- ==================== 2026_S_1 VIEW: 여름방학 도둑질 워크숍 (188:379) ==================== -->
+      <div class="page-view" id="archive2026S1View" data-node-id="188:379" hidden>
+        <main>
+          <!-- Category Breadcrumb Section (188:381) -->
+          <section class="archive-category-section" aria-label="현재 카테고리" data-node-id="188:381">
+            <div class="archive-category-inner">
+              <p class="archive-category-year">2026</p>
+              <div class="archive-category-rule" aria-hidden="true">
+                <img src="assets/archive-line-thick.svg" alt="" width="940" height="2">
+              </div>
+              <div class="archive-category-meta">
+                <span class="archive-category-semester">여름방학</span>
+                <span class="archive-category-name">도둑질 워크숍</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Introduction + Infinite Carousel (188:440) -->
+          <section class="introduction-section workshop-introduction-section" aria-labelledby="archiveS1IntroHeading" data-node-id="188:440">
+            <div class="introduction-content" data-node-id="188:441">
+              <h1 id="archiveS1IntroHeading" class="introduction-heading" data-node-id="188:442">도둑질 워크숍</h1>
+              <p class="introduction-body" data-node-id="188:443">
+                여름방학 동안 진행한 5주 간의 워크숍 활동입니다. 이 활동에서는 책『도둑질은 좋다』를 바탕으로, 책이 제안하는 도둑질 워크숍의 13가지 단계 중 디자인에 적용할 수 있는 5가지 단계를 시도했습니다. 그리고 ‘훔쳐야 할 수 있는 시대’의 창작자로서 어떤 태도를 지녀야 하는지 탐색했습니다.
+              </p>
+            </div>
+
+            <!-- Scroll Carousel (188:556) with Previous button2 (200:188) & Next Button2 (200:189) -->
+            <div class="workshop-carousel" id="workshopCarousel" aria-roledescription="carousel" aria-label="도둑질 워크숍 소개 이미지">
+              <button
+                type="button"
+                class="workshop-chevron-btn workshop-chevron-btn--prev"
+                id="workshopPrevBtn"
+                aria-label="이전 이미지"
+                data-node-id="200:188"
+              >
+                <img src="assets/icon-chevron-prev.svg" alt="" width="51" height="53">
+              </button>
+
+              <div class="workshop-carousel-viewport" data-node-id="188:556">
+                <div class="workshop-carousel-track" id="workshopCarouselTrack">
+                  <!-- Leading clones of slides 5 & 6 for seamless 2-up backward wrap -->
+                  <div class="workshop-carousel-slide" aria-hidden="true">
+                    <img src="assets/workshop-slide-5.png" alt="" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" aria-hidden="true">
+                    <img src="assets/workshop-slide-6.png" alt="" width="465" height="620">
+                  </div>
+                  <!-- Real slides 1..6 -->
+                  <div class="workshop-carousel-slide" data-slide-index="0" data-node-id="188:555">
+                    <img src="assets/workshop-slide-1.png" alt="도둑질 워크숍 표지" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" data-slide-index="1" data-node-id="188:554">
+                    <img src="assets/workshop-slide-2.png" alt="도둑질 워크숍 설명 1" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" data-slide-index="2" data-node-id="188:550">
+                    <img src="assets/workshop-slide-3.png" alt="도둑질 워크숍 설명 2" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" data-slide-index="3" data-node-id="188:551">
+                    <img src="assets/workshop-slide-4.png" alt="도둑질 워크숍 설명 3" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" data-slide-index="4" data-node-id="188:552">
+                    <img src="assets/workshop-slide-5.png" alt="도둑질 워크숍 설명 4" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" data-slide-index="5" data-node-id="188:553">
+                    <img src="assets/workshop-slide-6.png" alt="도둑질 워크숍 설명 5" width="465" height="620">
+                  </div>
+                  <!-- Trailing clones of slides 1 & 2 for seamless 2-up forward wrap -->
+                  <div class="workshop-carousel-slide" aria-hidden="true">
+                    <img src="assets/workshop-slide-1.png" alt="" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" aria-hidden="true">
+                    <img src="assets/workshop-slide-2.png" alt="" width="465" height="620">
+                  </div>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="workshop-chevron-btn workshop-chevron-btn--next"
+                id="workshopNextBtn"
+                aria-label="다음 이미지"
+                data-node-id="200:189"
+              >
+                <img src="assets/icon-chevron-next.svg" alt="" width="51" height="53">
+              </button>
+            </div>
+          </section>
+
+          <!-- Category select1 Cards (188:383) -->
+          <section class="archive-select-section" aria-label="항목 선택" data-node-id="188:383">
+            <!-- Card 1: 최애 해부하기 (HoverAni(1): 201:270, ExplainPage(1): 201:343) -->
+            <button
+              type="button"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="workshopCard1"
+              data-explain-week="1"
+              data-node-id="188:384"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="201:270">
+                <span class="archive-card-photo-slot archive-card-photo-slot--ws1" data-node-id="201:265">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--ws1">
+                    <img
+                      src="assets/hover-2026-s-1-icon1.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="188:385">
+                <span class="archive-card-title" data-node-id="188:386">최애 해부하기</span>
+                <span class="archive-card-desc" data-node-id="188:387">1주차 활동</span>
+              </span>
+            </button>
+
+            <!-- Card 2: 마이크로 도둑질 (HoverAni(2): 201:282, ExplainPage(2): 201:367) -->
+            <button
+              type="button"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="workshopCard2"
+              data-explain-week="2"
+              data-node-id="188:388"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="201:282">
+                <span class="archive-card-photo-slot archive-card-photo-slot--ws2" data-node-id="201:266">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--ws2">
+                    <img
+                      src="assets/hover-2026-s-1-icon2.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="188:389">
+                <span class="archive-card-title" data-node-id="188:390">마이크로 도둑질</span>
+                <span class="archive-card-desc" data-node-id="188:391">2주차 활동</span>
+              </span>
+            </button>
+
+            <!-- Card 3: 나만의 도둑질 기준 세우기 (HoverAni(3): 201:293, ExplainPage(3): 201:384) -->
+            <button
+              type="button"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="workshopCard3"
+              data-explain-week="3"
+              data-node-id="188:392"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="201:293">
+                <span class="archive-card-photo-slot archive-card-photo-slot--ws3" data-node-id="201:267">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--ws3">
+                    <img
+                      src="assets/hover-2026-s-1-icon3.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content archive-card-content--multiline" data-node-id="188:393">
+                <span class="archive-card-title archive-card-title--multiline" data-node-id="188:394">나만의 도둑질<br>기준 세우기</span>
+                <span class="archive-card-desc archive-card-desc--pinned" data-node-id="188:455">3주차 활동</span>
+              </span>
+            </button>
+
+            <!-- Card 4: 레퍼런스 훔쳐보기 (HoverAni(4): 201:304, ExplainPage(4): 201:402) -->
+            <button
+              type="button"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="workshopCard4"
+              data-explain-week="4"
+              data-node-id="188:445"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="201:304">
+                <span class="archive-card-photo-slot archive-card-photo-slot--ws4" data-node-id="201:268">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--ws4">
+                    <img
+                      src="assets/hover-2026-s-1-icon4.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="188:446">
+                <span class="archive-card-title" data-node-id="188:447">레퍼런스 훔쳐보기</span>
+                <span class="archive-card-desc" data-node-id="188:448">4주차 활동</span>
+              </span>
+            </button>
+
+            <!-- Card 5: 레퍼런스 폴더 정리하기 (HoverAni(5): 201:315, ExplainPage(5): 201:420) -->
+            <button
+              type="button"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="workshopCard5"
+              data-explain-week="5"
+              data-node-id="188:450"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="201:315">
+                <span class="archive-card-photo-slot archive-card-photo-slot--ws5" data-node-id="201:269">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--ws5">
+                    <img
+                      src="assets/hover-2026-s-1-icon5.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content archive-card-content--multiline" data-node-id="188:451">
+                <span class="archive-card-title archive-card-title--multiline" data-node-id="188:452">레퍼런스 폴더<br>정리하기</span>
+                <span class="archive-card-desc archive-card-desc--pinned" data-node-id="188:453">5주차 활동</span>
+              </span>
+            </button>
+          </section>
+        </main>
+
+        <!-- Info_Credit1 / Footer Section -->
+        <footer class="credit-section" data-node-id="174:54">
+          <div class="credit-social">
+            <p class="credit-line">
+              <strong class="credit-label">Instagram</strong>
+              <a
+                href="https://www.instagram.com/indego_official/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="credit-link"
+              >@indego_official</a>
+            </p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line">© 2026 inde:go. All rights reserved.</p>
+          <div class="credit-author">
+            <p class="credit-line">Designed &amp; Developed by HYOLIN KIM</p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line">Fonts: NEXON Lv1 Gothic (© NEXON Korea), godoRounded (© NHN Commerce)</p>
+        </footer>
+      </div>
+
+      <!-- ==================== 2026_2_1 VIEW: 2학기 디자인 스터디 (188:832) ==================== -->
+      <div class="page-view" id="archive202621View" data-node-id="188:832" hidden>
+        <main>
+          <!-- Category Breadcrumb Section (188:834) -->
+          <section class="archive-category-section" aria-label="현재 카테고리" data-node-id="188:834">
+            <div class="archive-category-inner">
+              <p class="archive-category-year">2026</p>
+              <div class="archive-category-rule" aria-hidden="true">
+                <img src="assets/archive-line-thick.svg" alt="" width="940" height="2">
+              </div>
+              <div class="archive-category-meta">
+                <span class="archive-category-semester">2학기</span>
+                <span class="archive-category-name">디자인 스터디</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Introduction Section + 2-Up Infinite Carousel (235:2185) -->
+          <section class="introduction-section workshop-introduction-section" aria-labelledby="archive21IntroHeading" data-node-id="235:2185">
+            <div class="introduction-content" data-node-id="235:2186">
+              <h1 id="archive21IntroHeading" class="introduction-heading" data-node-id="235:2187">디자인 지식in</h1>
+              <p class="introduction-body" data-node-id="235:2188">
+                매주 학교 도서관에서 함께 디자인 서적을 읽고 인사이트를 공유하는 활동입니다. 5주 간 함께 서적을 읽으며 디자인을 공부하고 공유했습니다.
+              </p>
+            </div>
+
+            <!-- Scroll Carousel (236:2190) with Previous button2 (236:2202) & Next Button2 (236:2204) -->
+            <div class="workshop-carousel" id="designStudyCarousel" aria-roledescription="carousel" aria-label="디자인 지식in 소개 이미지">
+              <button
+                type="button"
+                class="workshop-chevron-btn workshop-chevron-btn--prev"
+                id="designStudyPrevBtn"
+                aria-label="이전 이미지"
+                data-node-id="236:2202"
+              >
+                <img src="assets/icon-chevron-prev.svg" alt="" width="51" height="53">
+              </button>
+
+              <div class="workshop-carousel-viewport" data-node-id="236:2190">
+                <div class="workshop-carousel-track" id="designStudyCarouselTrack">
+                  <!-- Leading clones of slides 6 & 7 for seamless 2-up backward wrap -->
+                  <div class="workshop-carousel-slide" aria-hidden="true">
+                    <img src="assets/design-study-slide-6.png" alt="" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" aria-hidden="true">
+                    <img src="assets/design-study-slide-7.png" alt="" width="465" height="620">
+                  </div>
+                  <!-- Real slides 1..7 -->
+                  <div class="workshop-carousel-slide" data-slide-index="0" data-node-id="236:2220">
+                    <img src="assets/design-study-slide-1.png" alt="디자인 지식in 표지" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" data-slide-index="1" data-node-id="236:2214">
+                    <img src="assets/design-study-slide-2.png" alt="디자인 지식in 개요" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" data-slide-index="2" data-node-id="236:2215">
+                    <img src="assets/design-study-slide-3.png" alt="디자인 지식in 활동 1" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" data-slide-index="3" data-node-id="236:2216">
+                    <img src="assets/design-study-slide-4.png" alt="디자인 지식in 활동 2" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" data-slide-index="4" data-node-id="236:2217">
+                    <img src="assets/design-study-slide-5.png" alt="디자인 지식in 활동 3" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" data-slide-index="5" data-node-id="236:2218">
+                    <img src="assets/design-study-slide-6.png" alt="디자인 지식in 활동 4" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" data-slide-index="6" data-node-id="236:2219">
+                    <img src="assets/design-study-slide-7.png" alt="디자인 지식in 활동 5" width="465" height="620">
+                  </div>
+                  <!-- Trailing clones of slides 1 & 2 for seamless 2-up forward wrap -->
+                  <div class="workshop-carousel-slide" aria-hidden="true">
+                    <img src="assets/design-study-slide-1.png" alt="" width="465" height="620">
+                  </div>
+                  <div class="workshop-carousel-slide" aria-hidden="true">
+                    <img src="assets/design-study-slide-2.png" alt="" width="465" height="620">
+                  </div>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="workshop-chevron-btn workshop-chevron-btn--next"
+                id="designStudyNextBtn"
+                aria-label="다음 이미지"
+                data-node-id="236:2204"
+              >
+                <img src="assets/icon-chevron-next.svg" alt="" width="51" height="53">
+              </button>
+            </div>
+          </section>
+
+          <!-- Category select1 Cards (188:836) -->
+          <section class="archive-select-section" aria-label="항목 선택" data-node-id="188:836">
+            <button type="button" class="archive-select-card" data-node-id="188:837">
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="188:838">
+                <span class="archive-card-title" data-node-id="188:839">제목</span>
+                <span class="archive-card-desc" data-node-id="188:840">설명</span>
+              </span>
+            </button>
+
+            <button type="button" class="archive-select-card" data-node-id="188:841">
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="188:842">
+                <span class="archive-card-title" data-node-id="188:843">제목</span>
+                <span class="archive-card-desc" data-node-id="188:844">설명</span>
+              </span>
+            </button>
+
+            <button type="button" class="archive-select-card" data-node-id="188:845">
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="188:846">
+                <span class="archive-card-title" data-node-id="188:847">제목</span>
+                <span class="archive-card-desc" data-node-id="188:848">설명</span>
+              </span>
+            </button>
+          </section>
+        </main>
+
+        <!-- Info_Credit1 / Footer Section -->
+        <footer class="credit-section" data-node-id="174:54">
+          <div class="credit-social">
+            <p class="credit-line">
+              <strong class="credit-label">Instagram</strong>
+              <a
+                href="https://www.instagram.com/indego_official/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="credit-link"
+              >@indego_official</a>
+            </p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line">© 2026 inde:go. All rights reserved.</p>
+          <div class="credit-author">
+            <p class="credit-line">Designed &amp; Developed by HYOLIN KIM</p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line">Fonts: NEXON Lv1 Gothic (© NEXON Korea), godoRounded (© NHN Commerce)</p>
+        </footer>
+      </div>
+
+      <!-- ==================== 2026_2_2 VIEW: 2학기 필드 스터디 (188:876) ==================== -->
+      <div class="page-view" id="archive202622View" data-node-id="188:876" hidden>
+        <main>
+          <!-- Category Breadcrumb Section (188:878) -->
+          <section class="archive-category-section" aria-label="현재 카테고리" data-node-id="188:878">
+            <div class="archive-category-inner">
+              <p class="archive-category-year">2026</p>
+              <div class="archive-category-rule" aria-hidden="true">
+                <img src="assets/archive-line-thick.svg" alt="" width="940" height="2">
+              </div>
+              <div class="archive-category-meta">
+                <span class="archive-category-semester">2학기</span>
+                <span class="archive-category-name">필드 스터디</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Introduction Section (191:920) -->
+          <section class="introduction-section archive-introduction-section" aria-labelledby="archive22IntroHeading" data-node-id="191:920">
+            <div class="introduction-content" data-node-id="191:921">
+              <h1 id="archive22IntroHeading" class="introduction-heading" data-node-id="191:922">필드 스터디</h1>
+              <p class="introduction-body" data-node-id="191:923">
+                교내를 벗어나 외부에서 진행하는 활동입니다. 부원들과 직접 현장을 답사하고 탐방하며 시야를 넓히고 친목을 다질 수 있도록 구성했습니다. 또한 1학기에 이어 ‘인디고 영화제’를 진행하며 예술적 소양도 함께 길렀습니다.
+              </p>
+            </div>
+          </section>
+
+          <!-- Category select1 Cards (188:880) -->
+          <section class="archive-select-section" aria-label="항목 선택" data-node-id="188:880">
+            <!-- Card 1: 필드 스터디 1 (2026_2_2_HoverAni(1): 191:925) -->
+            <a
+              href="https://www.instagram.com/p/DelC7yzn1Rt/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="field2Card1"
+              data-node-id="188:881"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="191:925">
+                <span class="archive-card-photo-slot archive-card-photo-slot--s2c1-1" data-node-id="191:976">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--s2c1-1">
+                    <img
+                      src="assets/hover-2026-2-2-1-photo1.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--s2c1-1"
+                    >
+                  </span>
+                </span>
+                <span class="archive-card-photo-slot archive-card-photo-slot--s2c1-2" data-node-id="191:984">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--s2c1-2">
+                    <img
+                      src="assets/hover-2026-2-2-1-photo2.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--s2c1-2"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="188:882">
+                <span class="archive-card-title" data-node-id="188:883">필드 스터디 1</span>
+                <span class="archive-card-desc" data-node-id="188:884">이태원 거리</span>
+              </span>
+            </a>
+
+            <!-- Card 2: 필드 스터디 2 (2026_2_2_HoverAni(2): 191:942) -->
+            <a
+              href="https://www.instagram.com/p/DfWGrhDH4BN/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="field2Card2"
+              data-node-id="188:885"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="191:942">
+                <span class="archive-card-photo-slot archive-card-photo-slot--s2c2-1" data-node-id="191:971">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--s2c2-1">
+                    <img
+                      src="assets/hover-2026-2-2-2-photo1.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--s2c2-1"
+                    >
+                  </span>
+                </span>
+                <span class="archive-card-photo-slot archive-card-photo-slot--s2c2-2" data-node-id="191:972">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--s2c2-2">
+                    <img
+                      src="assets/hover-2026-2-2-2-photo2.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="188:886">
+                <span class="archive-card-title" data-node-id="188:887">필드 스터디 2</span>
+                <span class="archive-card-desc archive-card-desc--sm" data-node-id="188:888">MoMA 북스토어, 하우스 오브 신세계</span>
+              </span>
+            </a>
+
+            <!-- Card 3: 인디고 영화제 (2026_2_2_HoverAni(3): 191:947) -->
+            <a
+              href="https://www.instagram.com/p/DgB6fz-H3QQ/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="archive-select-card archive-select-card--hover-peek"
+              id="field2Card3"
+              data-node-id="188:889"
+            >
+              <span class="archive-card-photos" aria-hidden="true" data-node-id="191:947">
+                <span class="archive-card-photo-slot archive-card-photo-slot--s2c3-1" data-node-id="191:985">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--s2c3-1">
+                    <img
+                      src="assets/hover-2026-2-2-3-photo1.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--s2c3-1"
+                    >
+                  </span>
+                </span>
+                <span class="archive-card-photo-slot archive-card-photo-slot--s2c3-2" data-node-id="191:994">
+                  <span class="archive-card-photo-frame archive-card-photo-frame--s2c3-2">
+                    <img
+                      src="assets/hover-2026-2-2-3-photo2.png"
+                      alt=""
+                      class="archive-card-photo-img archive-card-photo-img--cover"
+                    >
+                  </span>
+                </span>
+              </span>
+              <img src="assets/archive-folder-yellow.png" alt="" aria-hidden="true" class="archive-card-bg">
+              <span class="archive-card-content" data-node-id="188:890">
+                <span class="archive-card-title" data-node-id="188:891">인디고 영화제</span>
+                <span class="archive-card-desc" data-node-id="188:892">트레인스포팅</span>
+              </span>
+            </a>
+          </section>
+        </main>
+
+        <!-- Info_Credit1 / Footer Section -->
+        <footer class="credit-section" data-node-id="174:54">
+          <div class="credit-social">
+            <p class="credit-line">
+              <strong class="credit-label">Instagram</strong>
+              <a
+                href="https://www.instagram.com/indego_official/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="credit-link"
+              >@indego_official</a>
+            </p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line">© 2026 inde:go. All rights reserved.</p>
+          <div class="credit-author">
+            <p class="credit-line">Designed &amp; Developed by HYOLIN KIM</p>
+            <p class="credit-line credit-spacer" aria-hidden="true">&nbsp;</p>
+          </div>
+          <p class="credit-line">Fonts: NEXON Lv1 Gothic (© NEXON Korea), godoRounded (© NHN Commerce)</p>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2026_S_1 ExplainPage(1..5) Modal Overlay (201:343..201:420) -->
+  <div
+    class="workshop-explain-overlay"
+    id="workshopExplainOverlay"
+    role="dialog"
+    aria-modal="true"
+    aria-label="도둑질 워크숍 활동 상세"
+    hidden
+  >
+    <div class="workshop-explain-stage" id="workshopExplainStage">
+      <button
+        type="button"
+        class="carousel-nav-btn carousel-nav-btn--prev"
+        id="explainPrevBtn"
+        aria-label="이전 페이지"
+      >
+        <span class="carousel-nav-btn-disc" aria-hidden="true">
+          <img src="assets/archive-bg.png" alt="" class="carousel-nav-bg-img">
+        </span>
+        <span class="carousel-nav-arrow carousel-nav-arrow--prev" aria-hidden="true">
+          <img src="assets/icon-arrow-next.svg" alt="" width="38" height="38">
+        </span>
+      </button>
+
+      <div class="workshop-explain-viewport" id="workshopExplainViewport">
+        <img
+          src="assets/workshop-w1-1.png"
+          alt="활동 상세 페이지"
+          width="562"
+          height="750"
+          class="workshop-explain-img"
+          id="workshopExplainImg"
+        >
+        <div class="explain-board-card" id="explainBoardCard" hidden>
+          <img src="assets/explain-paper-bg.png" alt="" aria-hidden="true" class="explain-board-bg">
+          <h2 class="explain-board-title" id="explainBoardTitle">한지 탐구 기록 (1)</h2>
+          <div class="explain-board-media" id="explainBoardMedia">
+            <img
+              src="assets/study-e1-1.png"
+              alt="한지 탐구 기록 (1)"
+              class="explain-board-img"
+              id="explainBoardImg"
+            >
+          </div>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        class="carousel-nav-btn carousel-nav-btn--next"
+        id="explainNextBtn"
+        aria-label="다음 페이지"
+      >
+        <span class="carousel-nav-btn-disc" aria-hidden="true">
+          <img src="assets/archive-bg.png" alt="" class="carousel-nav-bg-img">
+        </span>
+        <span class="carousel-nav-arrow" aria-hidden="true">
+          <img src="assets/icon-arrow-next.svg" alt="" width="38" height="38">
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

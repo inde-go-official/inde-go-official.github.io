@@ -1,0 +1,10 @@
+.netlify
+netlify.toml
+sample.md
+workshop_poster.jpg
+.DS_Store
+Thumbs.db
+assets/explain-bg.png
+assets/archive-folder-blue.png
+assets/explain-btn-mask.svg
+assets/explain-spine-line.svg
